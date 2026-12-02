@@ -363,12 +363,3 @@ Full list: [yt-dlp supported sites](https://github.com/yt-dlp/yt-dlp/blob/master
 ---
 
 <div align="center">
-
-**Made with ❤️ for the Windows community**
-
-⭐ Star this repo if you find it useful!
-
-</div>
-```
-
----
