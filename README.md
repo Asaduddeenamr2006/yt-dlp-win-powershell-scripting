@@ -358,7 +358,6 @@ Full list: [yt-dlp supported sites](https://github.com/yt-dlp/yt-dlp/blob/master
 - **yt-dlp Official:** https://github.com/yt-dlp/yt-dlp
 - **FFmpeg Official:** https://ffmpeg.org/
 - **PowerShell Docs:** https://docs.microsoft.com/powershell/
-- **Report Issues:** https://github.com/YOUR_USERNAME/yt-dlp-toolkit/issues
 
 ---
 
